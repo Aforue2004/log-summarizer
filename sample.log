@@ -1,0 +1,13 @@
+2026-11-11 08:15:02  ERROR mailcow: SMTP auth failed for user test
+2026-11-11 08:15:05 INFO mailcow: SMTP connection established for user test
+2026-11-11 08:15:10 WARNING mailcow: SMTP connection dropped unexpectedly for user test
+2026-11-11 08:15:20 INFO mailcow: SMTP connection re-established for user test
+2026-11-11 08:15:25 ERROR mailcow: SMTP auth failed for user test
+2026-11-11 08:15:30 WARNING mailcow: SMTP connection dropped unexpectedly for user test
+2026-11-11 08:15:33 INFO mailcow: SMTP connection re-established for user test
+2026-11-11 08:15:44 ERROR mailcow: SMTP auth failed for user test
+2026-11-11 08:15:50 WARNING mailcow: SMTP connection dropped unexpectedly for user test
+2026-11-11 08:15:55 INFO mailcow: SMTP connection re-established for user test
+2026-11-11 08:16:00 ERROR mailcow: SMTP auth failed for user test
+2026-11-12 09:00:00 INFO mailcow: earlier ERROR cleared
+2026-11-12 09:00:00 INFO earlier ERROR cleared SMTP auth failed for user test
