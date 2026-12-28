@@ -1,16 +1,16 @@
 # Log Summarizer
 
-Python script that counts log levels (INFO, WARNING, ERROR) and groups repeated error messages in a log file.
+A python script to count up the number of log levels (INFO, WARN, ERR) and group together any repeating errors in a log file.
 
-I built it from the kind of mail-server log checks I do at work, as my first step towards DevOps and MLOps automation. The sample log is made-up data.
+I built this from some of the mail-server log checking I do at work. It’s my first steps into DevOps and MLOps. The sample log below is just made-up data.
 
 ## What it does
 
 1. Reads `sample.log` line by line.
-2. Takes the third word of each line as the log level.
-3. Counts how many lines are INFO, WARNING and ERROR.
-4. Collects each unique ERROR message and counts how often it appears.
-5. Skips blank or incomplete lines instead of crashing.
+2. Uses the 3rd word on the line as the log level.
+3. Counts the amount of INFO, WARN and ERR lines.
+4. Groups all the different ERR messages together and counts them.
+5. Skips any lines that are empty or not fully formed rather than crashing.
 
 ## Log format it expects
 
