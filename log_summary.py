@@ -22,8 +22,12 @@ def summarize(lines):
                 errors[message] += 1
             else:
                 errors[message] = 1 
-    return f"(counts: {counts},\n Errors: {errors})"
+    return counts, errors
 
 if __name__ == "__main__":
     with open('sample.log', "r") as lines:
+        counts, errors = summarize(lines)
+        print(counts)
+        for message, count in errors.items():
+            print(f"{message} -> {count}")
         print(summarize(lines))
