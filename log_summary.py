@@ -1,11 +1,11 @@
-counts = {"INFO": 0, "WARNING": 0, "ERROR": 0}
-errors = {}
+def summarize(lines):
+    counts = {"INFO": 0, "WARNING": 0, "ERROR": 0}
+    errors = {}
 
-with open ('sample.log', "r") as f:
-    for line in f:
+
+    for line in lines:
         parts = line.split()
-        len_value = len(parts)
-        if len_value < 3:
+        if len(parts) < 3:
             continue 
         level = parts[2].strip(":")
         message = " ".join(parts[3:])
@@ -22,7 +22,8 @@ with open ('sample.log', "r") as f:
                 errors[message] += 1
             else:
                 errors[message] = 1 
+    return f"(counts: {counts},\n Errors: {errors})"
 
-print(counts)
-for error, message in errors.items():
-    print(f"{error} -> {message}")
+if __name__ == "__main__":
+    with open('sample.log', "r") as lines:
+        print(summarize(lines))
