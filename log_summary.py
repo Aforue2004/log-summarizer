@@ -30,4 +30,3 @@ if __name__ == "__main__":
         print(counts)
         for message, count in errors.items():
             print(f"{message} -> {count}")
-        print(summarize(lines))
