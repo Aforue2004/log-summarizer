@@ -54,3 +54,4 @@ mailcow: SMTP auth failed for user test -> 4
 - [ ] Add a few tests
 - [ ] Run it inside a Docker container
 - [ ] Run the tests automatically with GitHub Actions
+Tests: Run the tests with pytest
